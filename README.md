@@ -9,3 +9,9 @@ all experiments can be reproduced by simply running all cells in the notebook in
 take around 11 hours on an A100 GPU, while the kfold CV (kfold.py) takes around 7. 
 
 Alternatively, to run the code locally, login to wandb using the wandb CLI, and then just run the scripts as shown in the notebook. 
+
+To install all requirements needed to run the experiments, run the following command as in the notebook.
+
+```bash
+pip install lightning torch numpy pandas pytorch-metric-learning torchmetrics faiss-gpu-cu12 scikit-learn
+```
